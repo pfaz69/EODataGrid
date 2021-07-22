@@ -118,7 +118,9 @@ def generate_grid_files\
     if use_auto_grid == True:
         main_grid = Grid()
     else:
+        # The wanted vertex coordinates are specified in here
         main_grid = Grid(lon0=11, lat0=41, lon1=11, lat1=43, lon2=14, num_rows=8, num_cols=12)
+
         file_lons = open(input_path + '/lazio_grid_longitude.txt', 'r').readlines()
         grid_lons = [[float(item) for item in row.split()] for row in file_lons]
 
